@@ -269,7 +269,7 @@ int main() {
 
                         //collision
                         obj.velocity *= obj.CheckCollision(obj2);
-                        std::cout<<"radius: "<<obj.radius<<std::endl;
+                        // std::cout<<"radius: "<<obj.radius<<std::endl;
                     }
                 }
             }
@@ -596,8 +596,7 @@ std::vector<float> UpdateGridVertices(std::vector<float> vertices, const std::ve
     }
 
     float verticalShift = comY - originalMaxY;
-    std::cout<<"vertical shift: "<<verticalShift<<" |         comY: "<<comY<<"|            originalmaxy: "<<originalMaxY<<std::endl;
-
+    // std::cout<<"vertical shift: "<<verticalShift<<" |         comY: "<<comY<<"|            originalmaxy: "<<originalMaxY<<std::endl;
 
     for (int i = 0; i < vertices.size(); i += 3) {
 

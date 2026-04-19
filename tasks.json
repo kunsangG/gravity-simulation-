@@ -8,9 +8,10 @@
             "args": [
                 "-fdiagnostics-color=always",
                 "-g",
-                "${workspaceFolder}/src/gravity_sim.cpp",
+                "${workspaceFolder}/gravity_sim.cpp",
                 "-o",
-                "${workspaceFolder}/src/gravity_sim.exe",
+                "${workspaceFolder}/gravity_sim.exe",
+                "-lglew32",
                 "-lglfw3",
                 "-lopengl32",
                 "-lgdi32",

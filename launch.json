@@ -5,11 +5,16 @@
             "name": "g++ Debug",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/src/gravity_sim.exe",
+            "program": "${workspaceFolder}/gravity_sim.exe",
             "args": [],
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}",
-            "environment": [],
+            "environment": [
+                {
+                    "name": "PATH",
+                    "value": "C:/msys64/mingw64/bin;${env:PATH}"
+                }
+            ],
             "externalConsole": false,
             "MIMode": "gdb",
             "miDebuggerPath": "C:/msys64/mingw64/bin/gdb.exe",
